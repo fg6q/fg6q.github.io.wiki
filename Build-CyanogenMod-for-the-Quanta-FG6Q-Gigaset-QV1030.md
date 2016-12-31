@@ -30,16 +30,11 @@ In recent versions of Ubuntu, ~/bin should already be in your PATH. You can chec
 Enter the following to initialize the repository (Use --depth=1 to only get the current commit):  
 `$ cd ~/android/system/`  
 `$ repo init -u https://github.com/CyanogenMod/android.git -b cm-13.0 --depth=1`
+###Download the local manifest
+`git clone https://github.com/fg6q/local_manifests.git .repo/local_manifests` 
 ###Download the source code
 To start the download of all the source code to your computer (Use -c to only fetch the current branch):  
 `$ repo sync -c`
-###Download the device specific repos
-`mkdir device/quanta`  
-`git clone https://github.com/fg6q/android_device_quanta_fg6q.git device/quanta/fg6q`  
-`mkdir -p kernel/quanta`  
-`git clone https://github.com/fg6q/android_kernel_quanta_fg6q.git kernel/quanta/fg6q`  
-`mkdir vendor/quanta`  
-`git clone https://github.com/fg6q/android_vendor_quanta_fg6q.git vendor/quanta/fg6q` 
 ##Start the build
 `source build/envsetup.sh`  
 `brunch fg6q`
