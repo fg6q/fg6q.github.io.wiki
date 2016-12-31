@@ -27,9 +27,9 @@ In recent versions of Ubuntu, ~/bin should already be in your PATH. You can chec
 `    PATH="$HOME/bin:$PATH"`  
 `fi`  
 ###Initialize the CyanogenMod source repository
-Enter the following to initialize the repository (Use --depth=0 to only get the current commit):  
+Enter the following to initialize the repository (Use --depth=1 to only get the current commit):  
 `$ cd ~/android/system/`  
-`$ repo init -u https://github.com/CyanogenMod/android.git -b cm-13.0 --depth=0`
+`$ repo init -u https://github.com/CyanogenMod/android.git -b cm-13.0 --depth=1`
 ###Download the source code
 To start the download of all the source code to your computer (Use -c to only fetch the current branch):  
 `$ repo sync -c`
